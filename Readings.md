@@ -1,4 +1,4 @@
 
 # List of readings
 
-* [Posterior regularization](Posterior Regularization)
+* [Posterior regularization](PosteriorRegularization)
